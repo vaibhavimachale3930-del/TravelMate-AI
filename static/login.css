@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #071b35,
+        #123f68,
+        #087e8b
+    );
+}
+
+.auth-container {
+    width: 420px;
+    max-width: 90%;
+    padding: 40px 35px;
+
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #123f68;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 25px;
+    color: #172b4d;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.message {
+    color: #087e8b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+
+    border: 1px solid #d5dce5;
+    border-radius: 10px;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 8px rgba(8, 126, 139, 0.2);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    background: linear-gradient(135deg, #087e8b, #123f68);
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(8, 126, 139, 0.3);
+}
+
+.login-text {
+    margin-top: 25px;
+    color: #666;
+    font-size: 14px;
+}
+
+a {
+    color: #087e8b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .auth-container {
+        padding: 30px 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+}
